@@ -37,7 +37,7 @@ export function CTA() {
       <div className="container-wide">
         <FadeIn>
           <div className="relative overflow-hidden rounded-[2.5rem] border border-white/60 bg-gradient-to-br from-very-light-blue via-white to-primary/10 px-6 py-16 text-center shadow-card sm:px-12 sm:py-20 lg:px-16">
-            <GradientBlob className="left-[10%] top-[20%] h-48 w-48 bg-primary/20" />
+            <GradientBlob className="left-[10%] top-[20%] h-48  w-48 bg-primary/20" />
             <GradientBlob
               className="right-[15%] bottom-[10%] h-56 w-56 bg-brand-sky/15"
               delay={3}
