@@ -11,11 +11,13 @@ export const Colors = {
   },
 } as const;
 
+export const PRIVACY_POLICY_PATH = "/privacy-policy" as const;
+
 export const NAV_LINKS = [
-  { href: "#home", label: "Home" },
-  { href: "#services", label: "Services" },
-  { href: "#about", label: "About" },
-  { href: "#contact", label: "Contact" },
+  { href: "/", label: "Home" },
+  { href: "/#services", label: "Services" },
+  { href: "/#about", label: "About" },
+  { href: "/#contact", label: "Contact" },
 ] as const;
 
 export const SERVICES = [
@@ -144,17 +146,18 @@ export const PROCESS_STEPS = [
 
 export const FOOTER_LINKS = {
   quick: [
-    { href: "#home", label: "Home" },
-    { href: "#services", label: "Services" },
-    { href: "#about", label: "About" },
-    { href: "#contact", label: "Contact" },
+    { href: "/", label: "Home" },
+    { href: "/#services", label: "Services" },
+    { href: "/#about", label: "About" },
+    { href: "/#contact", label: "Contact" },
   ],
   services: [
-    { href: "#services", label: "Web Development" },
-    { href: "#services", label: "Mobile Apps" },
-    { href: "#services", label: "Cloud Services" },
-    { href: "#services", label: "IT Consulting" },
+    { href: "/#services", label: "Web Development" },
+    { href: "/#services", label: "Mobile Apps" },
+    { href: "/#services", label: "Cloud Services" },
+    { href: "/#services", label: "IT Consulting" },
   ],
+  legal: [{ href: PRIVACY_POLICY_PATH, label: "Privacy Policy" }],
 } as const;
 
 export const CONTACT_INFO = {
