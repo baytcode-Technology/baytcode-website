@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { NAV_LINKS } from "@/lib/constants";
@@ -35,33 +36,33 @@ export function Navbar() {
         }`}
         aria-label="Main navigation"
       >
-        <a
-          href="#home"
+        <Link
+          href="/"
           className="text-lg font-semibold tracking-tight text-brand-navy sm:text-xl"
         >
           Bayt<span className="text-primary">Code</span>
-        </a>
+        </Link>
 
         <ul className="hidden items-center gap-8 md:flex">
           {NAV_LINKS.map((link) => (
             <li key={link.href}>
-              <a
+              <Link
                 href={link.href}
                 className="text-sm font-medium text-medium-gray transition-colors hover:text-brand-navy"
               >
                 {link.label}
-              </a>
+              </Link>
             </li>
           ))}
         </ul>
 
         <div className="hidden md:block">
-          <a
-            href="#contact"
+          <Link
+            href="/#contact"
             className="inline-flex items-center rounded-full bg-brand-accent px-5 py-2.5 text-sm font-medium text-white shadow-glow transition-all hover:scale-[1.03] hover:bg-brand-navy hover:shadow-lg"
           >
             Get Started
-          </a>
+          </Link>
         </div>
 
         <button
@@ -87,23 +88,23 @@ export function Navbar() {
               <ul className="flex flex-col gap-4">
                 {NAV_LINKS.map((link) => (
                   <li key={link.href}>
-                    <a
+                    <Link
                       href={link.href}
                       className="block text-base font-medium text-dark-gray"
                       onClick={() => setMobileOpen(false)}
                     >
                       {link.label}
-                    </a>
+                    </Link>
                   </li>
                 ))}
                 <li className="pt-2">
-                  <a
-                    href="#contact"
+                  <Link
+                    href="/#contact"
                     className="flex w-full justify-center rounded-full bg-brand-accent px-5 py-3 text-sm font-medium text-white"
                     onClick={() => setMobileOpen(false)}
                   >
                     Get Started
-                  </a>
+                  </Link>
                 </li>
               </ul>
             </div>

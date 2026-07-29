@@ -1,7 +1,5 @@
+import Link from "next/link";
 import {
-  Linkedin,
-  Twitter,
-  Github,
   Mail,
   Phone,
   MapPin,
@@ -20,9 +18,9 @@ export function Footer() {
       <div className="container-wide section-padding !py-16">
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
           <div className="sm:col-span-2 lg:col-span-1">
-            <a href="#home" className="text-xl font-semibold text-brand-navy">
+            <Link href="/" className="text-xl font-semibold text-brand-navy">
               Bayt<span className="text-primary">Code</span>
-            </a>
+            </Link>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-medium-gray">
               BaytCode Technologies Pvt Ltd — delivering modern digital
               solutions for growing businesses worldwide.
@@ -109,7 +107,18 @@ export function Footer() {
         </div>
 
         <div className="mt-12 border-t border-very-light-blue pt-8 text-center">
-          <p className="text-sm text-medium-gray">
+          <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
+            {FOOTER_LINKS.legal.map((link) => (
+              <Link
+                key={link.label}
+                href={link.href}
+                className="text-sm text-medium-gray transition-colors hover:text-brand-navy"
+              >
+                {link.label}
+              </Link>
+            ))}
+          </div>
+          <p className="mt-4 text-sm text-medium-gray">
             © 2026 BaytCode Technologies Pvt Ltd. All rights reserved.
           </p>
         </div>
