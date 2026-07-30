@@ -13,6 +13,10 @@ import {
   Layers,
   Sparkles,
   Headphones,
+  Bot,
+  Brain,
+  Workflow,
+  BookOpen,
   type LucideIcon,
 } from "lucide-react";
 
@@ -31,6 +35,10 @@ const iconMap: Record<string, LucideIcon> = {
   Layers,
   Sparkles,
   HeadphonesIcon: Headphones,
+  Bot,
+  Brain,
+  Workflow,
+  BookOpen,
 };
 
 type ServiceIconProps = {

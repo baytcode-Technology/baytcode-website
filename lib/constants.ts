@@ -16,6 +16,7 @@ export const PRIVACY_POLICY_PATH = "/privacy-policy" as const;
 export const NAV_LINKS = [
   { href: "/", label: "Home" },
   { href: "/#services", label: "Services" },
+  { href: "/#ai-automation", label: "AI Solutions" },
   { href: "/#about", label: "About" },
   { href: "/#contact", label: "Contact" },
 ] as const;
@@ -69,7 +70,64 @@ export const SERVICES = [
     description:
       "Strategic technology guidance to align your digital roadmap with business goals.",
   },
+  {
+    icon: "Workflow",
+    title: "AI Automation",
+    description:
+      "Intelligent workflow automation that streamlines operations and reduces manual effort.",
+  },
+  {
+    icon: "Brain",
+    title: "LLM Integration",
+    description:
+      "Seamless integration of GPT, Claude, and custom language models into your products.",
+  },
 ] as const;
+
+export const AI_AUTOMATION = {
+  eyebrow: "Intelligent Solutions",
+  title: "AI Automation & LLM Integration",
+  description:
+    "Harness the power of artificial intelligence to automate workflows, enhance customer experiences, and unlock new capabilities. We build production-ready AI solutions tailored to your business.",
+  capabilities: [
+    {
+      icon: "Bot",
+      title: "Custom AI Agents",
+      description:
+        "Autonomous agents that handle tasks, answer queries, and execute workflows on your behalf.",
+    },
+    {
+      icon: "Brain",
+      title: "LLM API Integration",
+      description:
+        "Connect OpenAI, Anthropic, and custom models into your web and mobile applications.",
+    },
+    {
+      icon: "Workflow",
+      title: "Workflow Automation",
+      description:
+        "Automate repetitive processes with intelligent triggers, routing, and decision logic.",
+    },
+    {
+      icon: "BookOpen",
+      title: "RAG & Knowledge Bases",
+      description:
+        "Retrieval-augmented generation systems that ground AI responses in your company data.",
+    },
+    {
+      icon: "Bot",
+      title: "AI Chatbots & Copilots",
+      description:
+        "Conversational interfaces and in-app copilots that assist users and boost productivity.",
+    },
+    {
+      icon: "Cpu",
+      title: "Model Fine-tuning & Deployment",
+      description:
+        "Custom model training, optimization, and secure deployment for your specific use cases.",
+    },
+  ],
+} as const;
 
 export const ABOUT_FEATURES = [
   "Modern Technologies",
@@ -154,6 +212,7 @@ export const FOOTER_LINKS = {
   services: [
     { href: "/#services", label: "Web Development" },
     { href: "/#services", label: "Mobile Apps" },
+    { href: "/#ai-automation", label: "AI Automation" },
     { href: "/#services", label: "Cloud Services" },
     { href: "/#services", label: "IT Consulting" },
   ],
